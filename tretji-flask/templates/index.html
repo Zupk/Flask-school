@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Kalkulator plače</title>
+</head>
+<body>
+    <form action="/delo" method="post">
+        Število ur:
+        <input type="text" name="stevilo">
+        Plača na uro:
+        <input type="text" name="placa">
+        <br>
+        <button type="submit">Izračunaj</button>
+    </form>
+    Izračun plače: {{izracun}}<br>
+    Zgodovina ur: {{ure}}<br>
+    Zgodovina denarja: {{placa}}<br>
+    Zgodovina Skupnega dobička: {{izracuni}}<br>
+</body>
+</html>
